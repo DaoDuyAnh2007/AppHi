@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HiFami Auto Harvest</string>
+    <string name="accessibility_service_desc">Tự động nhận diện hình ảnh nút thu hoạch và chạm vào màn hình trong game HiFami.</string>
+</resources>
